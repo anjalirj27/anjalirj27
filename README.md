@@ -1,47 +1,35 @@
 # Anjali Kulshreshth
 
-[GitHub](https://github.com/anjalirj27) · [LinkedIn](https://www.linkedin.com/in/anjali-kulshreshth-7986b4282/) · [Kaggle](https://www.kaggle.com/anji2705) · [Email](mailto:anjaliraj@nsut.ac.in)
+**Engineering undergraduate at Netaji Subhas University of Technology (NSUT)** · **Open Source Developer** · **AI/ML Enthusiast**
 
-Engineering undergraduate at **Netaji Subhas University of Technology (NSUT)**, passionate about building scalable web applications, designing reliable backend systems, and exploring AI agents, RAG, and multi-agent systems.
-
-**Open Source Developer** · **Kaggle Dataset Expert** · **Kaggle Notebook Expert** · **500+ DSA Problems Solved**
-
-[![LinkedIn Badge](https://img.shields.io/badge/-Anjali%20Kulshreshth-0A66C2?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/anjali-kulshreshth-7986b4282/)](https://www.linkedin.com/in/anjali-kulshreshth-7986b4282/) [![Kaggle Badge](https://img.shields.io/badge/-Anjali%20Kulshreshth-20BEFF?style=flat-square&logo=kaggle&logoColor=white&link=https://www.kaggle.com/anji2705)](https://www.kaggle.com/anji2705)
-
-### Open Source
-
-**Knative · Open Source Developer**  
-*Nov 2026 - Present · 2 mos · Remote*
-
-- Contributed to **Knative func CLI**, a CNCF project, through merged pull requests in Go.
-- Led the development and integration of the **Model Context Protocol (MCP)** feature into the func CLI.
-- Fixed token leakage and incorrect-deletion bugs, adding tests to improve reliability and security.
+[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Anjali%20Kulshreshth-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anjali-kulshreshth-7986b4282/) [![Kaggle Badge](https://img.shields.io/badge/Kaggle-Anjali%20Kulshreshth-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/anji2705) [![LeetCode Badge](https://img.shields.io/badge/LeetCode-jinx29-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/jinx29/) [![Email Badge](https://img.shields.io/badge/Email-anjaliraj%40nsut.ac.in-c14438?style=flat-square&logo=gmail&logoColor=white)](mailto:anjaliraj@nsut.ac.in)
 
 ### Works
 
 **Open Source**
 
-1. **[Knative](https://github.com/knative)**
-   - Contributing to the `func` CLI and building developer tooling for serverless functions.
-   - Led MCP feature development and integration, with focused improvements to reliability and security.
+1. **[Knative](https://github.com/knative)** · *Open Source Developer* · *Nov 2026–Present*
+   - Contributed to **Knative's `func` CLI**, a CNCF project, with merged pull requests in **Go**.
+   - Led development and integration of the **Model Context Protocol (MCP)** feature into the func CLI.
+   - Fixed **token leakage** and **incorrect-deletion** bugs, adding tests to improve reliability and security.
 
-2. **AsyncAPI**
-   - [Reported an AsyncAPI Docker configuration issue](https://github.com/asyncapi/website) involving an outdated Node.js version.
+2. **[AsyncAPI](https://github.com/asyncapi/website)** · *Node.js Open Source Contributor*
+   - Reported a Docker configuration issue involving an **outdated Node.js version**.
    - Identified runtime incompatibilities between the Docker environment and project dependencies.
 
 **Internships**
 
-1. **Sopra Steria** — *Software Engineering Intern*
+1. **Sopra Steria** · *Software Engineering Intern*
    - Worked on **SentinelSearch**, an AI-powered research and report-generation system.
-   - Built capabilities involving multi-agent orchestration, retrieval-augmented generation, vector databases, and security guardrails.
+   - Built capabilities involving **multi-agent orchestration**, **retrieval-augmented generation**, **vector databases**, and **security guardrails**.
 
 **Achievements**
 
-- Finalist at **Flipkart GRiD Lock 2.0** and participant in the Adobe University Hackathon and Smart India Hackathon (SIH).
-- Achieved a **Top 1% finish** in the 2026 Amazon ML Challenge and **Top 5%** in 2025.
-- Solved **500+ DSA problems** across multiple platforms.
-- Selected as an **FFE Scholar (2023–2027)**.
-- Kaggle Dataset Expert and Notebook Expert.
+- **Kaggle:** Ranked in the **top 1%** in the **2026 Amazon ML Challenge** and **top 5%** in the 2025 edition.
+- **Hackathons:** Finalist at **Flipkart GRiDLock 2.0**; participated in the **Adobe University Hackathon** and **Smart India Hackathon (SIH)**.
+- **Problem Solving:** Solved **500+ DSA problems** across multiple platforms.
+- **Scholarship:** Selected as an **FFE Scholar (2023–2027)**.
+- **Kaggle Competitions:** Competed in **Kaggriculture** and the **AI Agent Security Challenge** (OpenAI, Google, IEEE); earned **Dataset Expert** and **Notebook Expert** status.
 
 ### Technical Skills
 
@@ -54,6 +42,6 @@ Engineering undergraduate at **Netaji Subhas University of Technology (NSUT)**, 
 
 ### Interests
 
-Open Source · Backend Engineering · System Design · LLD & HLD · AI Agents · Scalable Software Systems
+**Open Source** · **Backend Engineering** · **System Design** · **LLD & HLD** · **AI Agents** · **Scalable Software Systems**
 
 ---
