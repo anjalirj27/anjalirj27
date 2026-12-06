@@ -2,7 +2,7 @@
 
 **Engineering undergraduate at Netaji Subhas University of Technology (NSUT)** · **Open Source Developer** · **AI/ML Enthusiast**
 
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anjali-kulshreshth-7986b4282/) [![Kaggle Badge](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/anjalirj27)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anjali-kulshreshth-7986b4282/) [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/anjalirj27) [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/anjalirj27/)
 
 ### Works
 
