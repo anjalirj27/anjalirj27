@@ -23,8 +23,5 @@
    - Worked on **SentinelSearch**, an AI-powered research and report-generation system.
    - Built capabilities involving **multi-agent orchestration**, **retrieval-augmented generation**, **vector databases**, and **security guardrails**.
 
-### Interests
-
-**Open Source** · **Backend Engineering** · **System Design** · **LLD & HLD** · **AI Agents** · **Scalable Software Systems**
 
 ---
