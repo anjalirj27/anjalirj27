@@ -2,7 +2,7 @@
 
 **Engineering undergraduate at Netaji Subhas University of Technology (NSUT)** · **Open Source Developer** · **AI/ML Enthusiast**
 
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anjali-kulshreshth-7986b4282/) [![Kaggle Badge](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/anji2705) [![LeetCode Badge](https://img.shields.io/badge/LeetCode-jinx29-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/jinx29/) [![Email Badge](https://img.shields.io/badge/Email-anjaliraj%40nsut.ac.in-c14438?style=flat-square&logo=gmail&logoColor=white)](mailto:anjaliraj@nsut.ac.in)
+[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anjali-kulshreshth-7986b4282/) [![Kaggle Badge](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/anj2705) [![LeetCode Badge](https://img.shields.io/badge/LeetCode-jinx29-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/jinx29/) [![Email Badge](https://img.shields.io/badge/Email-anjalikulshrest27%40gmail.com-c14438?style=flat-square&logo=gmail&logoColor=white)](mailto:anjalikulshrest27@gmail.com)
 
 ### Works
 
